@@ -45,7 +45,10 @@ CutieWindow {
         model: allAppsModel
         cellWidth: width / Math.floor(width / 85)
         cellHeight: cellWidth
-
+        
+        reuseItems: true
+        cacheBuffer: height > 0 ? Math.min(height / 2, 500) : 0
+        
         // Pull-to-refresh logic
         property real tempContentY: 0
         property bool refreshing: false
